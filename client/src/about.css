@@ -1,0 +1,11 @@
+div {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    color: #333;
+}
+
+div img {
+    width: 150px;
+    margin-bottom: 15px;
+}

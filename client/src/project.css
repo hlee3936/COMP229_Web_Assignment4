@@ -1,0 +1,7 @@
+img {
+    display: block;
+    width: 100px;
+    height: auto;
+    margin: 15px auto;
+    border-radius: 6px;
+}
