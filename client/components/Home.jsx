@@ -12,8 +12,9 @@ export default function Home() {
             </div>
 
             <div className="container">
-                <h4>Mission Statement</h4>
-                <p>Building simple, fast, and efficient software.</p>
+                <h4>Mission Statements</h4>
+                <p>"Building simple, fast, and efficient software."</p>
+                <p>"Designing user-friendly applications that present relevant information."</p>
             </div>
         </div>
     )
